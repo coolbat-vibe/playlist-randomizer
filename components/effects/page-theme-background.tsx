@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 
 import { useTheme } from "next-themes";
 
+import { withBasePath } from "@/lib/utils";
 import { useReducedMotion } from "@/lib/hooks/use-reduced-motion";
 import { usePageTheme } from "@/lib/theme/page-theme-context";
 import { usePlaybackStore } from "@/store/playback-store";
@@ -282,7 +283,7 @@ function RainyGlassScene() {
       {/* scenery: the world outside, blurred + dimmed but still visible */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/hero-scenery.jpg"
+        src={withBasePath("/hero-scenery.jpg")}
         alt=""
         loading="eager"
         onError={(e) => {

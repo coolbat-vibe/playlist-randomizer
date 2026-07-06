@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, type ReactNode } from "react";
 
-import { cn } from "@/lib/utils";
+import { cn, withBasePath } from "@/lib/utils";
 
 type Drop = {
   x: number;
@@ -216,7 +216,7 @@ export function RainyGlass({
       {/* scenery: the world outside the window, blurred and dimmed */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/hero-scenery.jpg"
+        src={withBasePath("/hero-scenery.jpg")}
         alt=""
         aria-hidden="true"
         loading="eager"
